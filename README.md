@@ -1,5 +1,5 @@
 # Rubik's Cube Toolkit
-A comprehensive open-source guide and utility hub designed to support the Rubik's cube enthusiast's experience. 
+A comprehensive open-source guide and utility hub designed to support the Rubik's cube enthusiast's experience.
 
 ## Key Features ✨
 
