@@ -1,14 +1,19 @@
-# Rubiks-Cube-guide
-Everything you need to make solving a rubik's cube a bit easier
+# Rubik's Cube Toolkit
+A comprehensive open-source guide and utility hub designed to support the Rubik's cube enthusiast's experience.
 
-Currently available:
-1. Sizes 2 to 4
-2. Scrambler
-3. Notation dictionary
+## Key Features ✨
 
-Other tasks to complete:
-1. Solve timer
-2. Tips and tricks
-3. Patterns directory
-4. More cube sizes
-- [x] more efficient menu - way to put functions in dictionary?
+### Multi-Size Support 🛠️
+- Currently posses native support for standard cube sizes 2x2, 3x3 and 4x4.
+
+### Scrambler 🔀
+- Randomised algorithm to generate fresh, valid scrambles for all supported cube sizes.
+
+### Interactive Notation Dictionary 📖
+- Detailed breakdown of standard notation and move definitions.
+
+## Future Additions 🚀
+- Stopwatch Integration
+- Visual Guides
+- Patterns directory
+- More cube sizes
